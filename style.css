@@ -1,0 +1,224 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(images/fundo2.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+.tela-login {
+  width: 100%;
+  max-width: 500px;
+  min-width: 300px;
+  height: 600px;
+  max-height: 500px;
+  /* background-color: rgba(255, 255, 255, 0.9); */
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 5px 5px 20px 10px rgba(0, 0, 0, 0.9);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  border: 2px solid black;
+}
+
+.form-login {
+  width: 20%;
+  max-width: 750px;
+  min-width: 450px;
+  height: 460px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  /* background-color: red; */
+}
+
+.titulo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  /* background-color: yellow; */
+}
+
+.inputs {
+  width: 100%;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.campo-login {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.campo-login label {
+  width: 80px;
+  font-weight: bold;
+  font-size: 1.5rem;
+  padding: 5px;
+  width: 100px;
+}
+
+.campo-login input {
+  flex: 1 1 200px;
+  max-width: 250px;
+  height: 35px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+#cadastrar {
+  display: none;
+}
+
+.tela-cadastro {
+  width: 100%;
+  max-width: 700px;
+  min-width: 300px;
+  height: 600px;
+  max-height: 500px;
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 5px 5px 20px 10px rgba(0, 0, 0, 0.9);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  border: 2px solid black;
+}
+
+.form-cadastro {
+  width: 100%;
+  max-width: 700px;
+  min-width: 300px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.emails,
+.senhas {
+  display: flex;
+  gap: 10px;
+}
+
+.campo-cadastro {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.campo-cadastro label {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.campo-cadastro input {
+  width: 250px;
+  height: 35px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  padding: 5px;
+  outline: none;
+}
+
+.campo-cadastro input:focus {
+  outline: 1px solid rgb(0, 0, 0);
+  box-shadow: 5px 5px 10px 1px rgba(0, 0, 0, 0.7);
+}
+
+.botoes-login {
+  padding: 5px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.botoes-login button:nth-child(1) {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.botoes-login button:nth-child(1):hover {
+  outline: 1px solid black;
+  box-shadow: 6px 6px 10px 1px rgba(0, 0, 0, 0.9);
+}
+
+.botoes-login button:nth-child(2) {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.botoes-login button:nth-child(2):hover {
+  outline: 1px solid black;
+  box-shadow: 6px 6px 10px 1px rgba(0, 0, 0, 0.9);
+}
+
+.botoes-cadastro {
+  padding: 5px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.botoes-cadastro button:nth-child(1) {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.botoes-cadastro button:nth-child(1):hover {
+  outline: 1px solid black;
+  box-shadow: 6px 6px 10px 1px rgba(0, 0, 0, 0.9);
+}
+
+.botoes-cadastro button:nth-child(2) {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.botoes-cadastro button:nth-child(2):hover {
+  outline: 1px solid black;
+  box-shadow: 6px 6px 10px 1px rgba(0, 0, 0, 0.9);
+}
